@@ -1,0 +1,4 @@
+interface:
+  display_name: "ai-3d-photo"
+  short_description: "Render the reference office floor plan as a 3D cutaway"
+  default_prompt: "用 $ai-3d-photo 将上传的办公室户型图渲染成一张 3D 建筑剖视 PNG。"
